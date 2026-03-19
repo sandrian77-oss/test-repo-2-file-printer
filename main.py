@@ -3,4 +3,4 @@ with open('sample.txt') as file:
 
 print("File content: ")
 print(content)
-
+print("Done")
